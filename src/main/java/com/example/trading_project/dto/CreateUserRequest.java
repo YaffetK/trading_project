@@ -1,6 +1,7 @@
 package com.example.trading_project.dto;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
 public record CreateUserRequest (
@@ -14,10 +15,16 @@ public record CreateUserRequest (
         @Email(message = "Email must be valid")
      String email,
      @NotBlank(message = "Password is required")
-     @Size(min = 8, message = "password is required at least 8 characters")
+      @Size(min = 10, message = "password is required at least 10 characters")
+      @Pattern(
+              regexp = ".*[!@#$%^&*()+-].*",
+              message = "Password must contain at least one special character"
+      )
+      @Pattern(
+              regexp = ".*[A-Z].*",
+              message = "Password must contain at least one uppercase letter"
+      )
      String password
 
 
     ){}
-
-

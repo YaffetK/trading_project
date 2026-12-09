@@ -44,7 +44,6 @@ public class User {
     private Set<TradingCourse> tradingCourses = new HashSet<>();
 
 
-
     // bygger en konstructor
     public User (String firstName, String lastName,String email, String password){
         this.firstName = firstName;
@@ -123,5 +122,3 @@ public class User {
         this.createdAt = LocalDateTime.now();
     }
 }
-
-

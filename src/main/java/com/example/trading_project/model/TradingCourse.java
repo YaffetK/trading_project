@@ -27,7 +27,6 @@ public class TradingCourse {
 
     private boolean published;
 
-
     public String getTitle() {
         return title;
     }

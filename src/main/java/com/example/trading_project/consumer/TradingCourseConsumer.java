@@ -1,3 +1,5 @@
+
+/*
 package com.example.trading_project.consumer;
 
 import com.example.trading_project.config.RabbitMQConfig;
@@ -22,3 +24,5 @@ public class TradingCourseConsumer {
   }
 
 }
+
+*/

@@ -1,3 +1,6 @@
+
+/*
+
 package com.example.trading_project.service;
 
 import com.example.trading_project.config.RabbitMQConfig;
@@ -58,3 +61,5 @@ public class CourseEventPublisher {
         }
     }
 }
+
+*/

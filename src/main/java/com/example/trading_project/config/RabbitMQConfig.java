@@ -1,3 +1,6 @@
+/*
+
+
 package com.example.trading_project.config;
 
 import org.springframework.amqp.core.Binding;
@@ -34,3 +37,6 @@ public class RabbitMQConfig {
                 .with(TRADING_COURSE_ROUTING_KEY);
     }
 }
+
+
+*/
